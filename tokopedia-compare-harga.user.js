@@ -1,7 +1,7 @@
 // ==UserScript==
 // @name         Tokopedia Compare Harga AI
 // @namespace    compare-harga
-// @version      5.9
+// @version      5.10
 // @description  Compare harga Tokopedia + pemilihan produk BNIB termurah via Gemini AI
 // @match        https://www.tokopedia.com/*
 // @run-at       document-start
